@@ -2,12 +2,13 @@ API Supports Adding A new source for conversion irrespective of the nature of so
 
 * Configuring new Source , 
 Implementation must inherit 
+
  `public interface IXeService`
     `{`
         `ConversionServiceResponse Convert(ConversionServiceRequest Request);`
     `}`
 
-add snippet to  ServiceRegister 
+Add snippet to  ServiceRegister 
 
 ` #region YahooServiceRegistery`
             `var YahooSourceName = typeof(ExchangeInterfaceYahoo).FullName;`
