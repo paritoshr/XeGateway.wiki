@@ -10,7 +10,7 @@ Implementation must inherit
 
 ## Add snippet to  ServiceRegister 
 
-` #region YahooServiceRegistery`
+
             `var YahooSourceName = typeof(ExchangeInterfaceYahoo).FullName;`
             `var sourceYahoo = sourceManager.GetSourceByName(YahooSourceName);`
             `if (sourceYahoo == null)`
@@ -25,4 +25,4 @@ Implementation must inherit
 
             `}`
             `ServiceLocator.AddService((IXeService)Activator.CreateInstance(typeof(ExchangeInterfaceOanda)));`
-   `#endregion`
+   
