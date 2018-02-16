@@ -8,7 +8,7 @@ Implementation must inherit
         `ConversionServiceResponse Convert(ConversionServiceRequest Request);`
     `}`
 
-## Add snippet to  ServiceRegister 
+## Add code snippet to  ServiceRegister 
 
 
             `var YahooSourceName = typeof(ExchangeInterfaceYahoo).FullName;`
