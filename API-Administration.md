@@ -30,4 +30,4 @@ Implementation must inherit
 
 ## Updating Source
 
-![updae](https://github.com/paritoshr/XeGateway/blob/master/update.jpg)
+![updae](https://github.com/paritoshr/XeGateway/blob/master/Update.jpg)
