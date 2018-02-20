@@ -26,3 +26,7 @@ Implementation must inherit
             `}`
             `ServiceLocator.AddService((IXeService)Activator.CreateInstance(typeof(ExchangeInterfaceOanda)));`
    
+
+
+## Updating Source
+
